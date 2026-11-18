@@ -3,7 +3,7 @@
 
 <p align="center">
   I love turning messy, raw data into clean, reliable systems that businesses can actually trust and use <br>
-My focus is building modern data warehouses and Lakehouses, designing solid Star Schemas, and working with cloud platforms to create scalable data infrastructure.
+My focus is building modern data warehouses,Lakehouses, and Pipelines, designing solid Star Schemas, and working with cloud platforms to create scalable data infrastructure.
 </p>
 
 ---
