@@ -53,6 +53,7 @@ My focus is building modern data warehouses,Lakehouses, and Pipelines, designing
 |---------|-------------|------------|
 | [**SalesLakehouse-Databricks**](https://github.com/Isaacjohn990/SalesLakehouse-Databricks) | End-to-end Data Lakehouse using Medallion Architecture (Bronze → Silver → Gold) | Databricks, PySpark, Delta Lake |
 | [**Sales Data Warehouse (SQL Server)**](https://github.com/Isaacjohn990/SALES_DATAWAREHOUSE_SQL) | Modern Data Warehouse with ETL processes, data modeling & analytics | SQL Server, T-SQL, Star Schema |
+| [**Data Warehouse Project (SQL)**](https://github.com/Isaacjohn990/DATAWAREHOUSE_PROJECT_SQL) | End-to-end Data Warehouse built with SQL, covering data ingestion, cleansing, transformation and analytics-ready modeling | SQL Server, T-SQL, ETL, Star Schema |
 
 ---
 
