@@ -51,7 +51,7 @@ My focus is building modern data warehouses,Lakehouses, and Pipelines, designing
 
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
-| [**AdventureWorks Azure End-to-End**](https://github.com/Isaacjohn990/AdventureWorks-Azure-End-to-End-Data-Engineering) | Full Azure data engineering pipeline: ingestion → transformation → analytics using AdventureWorks & Medallion Architecture | ADF, ADLS Gen2, Databricks, Synapse Analytics, Power BI |
+
 | [**SalesLakehouse-Databricks**](https://github.com/Isaacjohn990/SalesLakehouse-Databricks) | End-to-end Data Lakehouse using Medallion Architecture (Bronze → Silver → Gold) | Databricks, PySpark, Delta Lake |
 | [**Sales Data Warehouse (SQL Server)**](https://github.com/Isaacjohn990/SALES_DATAWAREHOUSE_SQL) | Modern Data Warehouse with ETL processes, data modeling & analytics | SQL Server, T-SQL, Star Schema |
 
