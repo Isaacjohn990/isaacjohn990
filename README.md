@@ -11,7 +11,7 @@ My focus is building modern data warehouses,Lakehouses, and Pipelines, designing
 ### 🔗 Connect with me
 
 - 📧 **Email:** [isaaczachariahjohn@gmail.com](mailto:isaaczachariahjohn@gmail.com)
-- 💼 **LinkedIn:** [Isaac John](https://www.linkedin.com/in/isaac-john-426067272)
+- 💼 **LinkedIn:** [Isaac John](www.linkedin.com/in/isaac-john-426067272)
 - 🐦 **Twitter / X:** [@isaacjohn_de](https://twitter.com/isaacjohn_de)
 
 
