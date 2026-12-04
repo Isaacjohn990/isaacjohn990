@@ -1,5 +1,5 @@
 <h1 align="center">Hi, Isaac John, here 👋</h1>
-<h3 align="center">I am a Data Engineer | ETL Developer</h3>
+<h3 align="center">I am a Data Engineer </h3>
 
 <p align="center">
   I love turning messy, raw data into clean, reliable systems that businesses can actually trust and use <br>
@@ -20,7 +20,7 @@ My focus is building modern data warehouses,Lakehouses, and Pipelines, designing
 ### 🛠️ Technologies & Tools
 
 **Cloud Platforms**  
-`AWS` `Microsoft Azure`
+`Microsoft Azure`
 
 **Data Platforms & Processing**  
 `Databricks` `Apache Spark` `PySpark` `Delta Lake`
