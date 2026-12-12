@@ -52,7 +52,7 @@ My focus is building modern data warehouses, Lakehouse, and Pipelines, designing
 
 ### 🚀 Featured Projects
 
-#### [🌦️ Azure: Metadata-Driven Weather Lakehouse](https://github.com)
+#### [🌦️ Azure-weather-lakehouse-project](https://github.com)
 * **Automated Cloud ELT:** Built a zero-secret, metadata-driven ingestion pipeline using **Azure Data Factory**, **Key Vault**, and **ADLS Gen2** to pull live multi-city weather telemetry from the OpenWeather REST API.
 * **Medallion Architecture & BI:** Engineered **PySpark** and **Delta Lake** transformations in **Azure Databricks** (`Bronze → Silver → Gold`) with a dimensional **Star Schema** serving an interactive **Power BI** dashboard.
 
