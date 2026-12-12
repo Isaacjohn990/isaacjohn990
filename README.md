@@ -56,7 +56,7 @@ My focus is building modern data warehouses, Lakehouse, and Pipelines, designing
 * **Automated Cloud ELT:** Built a zero-secret, metadata-driven ingestion pipeline using **Azure Data Factory**, **Key Vault**, and **ADLS Gen2** to pull live multi-city weather telemetry from the OpenWeather REST API.
 * **Medallion Architecture & BI:** Engineered **PySpark** and **Delta Lake** transformations in **Azure Databricks** (`Bronze → Silver → Gold`) with a dimensional **Star Schema** serving an interactive **Power BI** dashboard.
 
-#### [🏢Modern-Enterprise Data Warehouse](https://github.com/Isaacjohn990/Modern-Enterprise-Sales-Data-Warehouse)
+#### [🏢Modern-Enterprise Data Warehouse](https://github.com/Isaacjohn990/Modern-Enterprise_Sales_DataWarehouse)
 * **End-to-End SQL ETL:** Built a structured **SQL Server** data warehouse using **T-SQL** stored procedures and DDL scripts to ingest, cleanse, and unify **CRM & ERP** datasets across Bronze, Silver, and Gold schemas.
 * **Dimensional Modeling:** Architected an analytics-ready **Star Schema** with standardized fact and dimension tables optimized for business intelligence reporting.
 
