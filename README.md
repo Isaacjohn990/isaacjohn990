@@ -19,20 +19,23 @@ My focus is building modern data warehouses, Lakehouse, and Pipelines, designing
 
 ### 🛠️ Technologies & Tools
 
-**Cloud Platforms**  
-`Microsoft Azure`
+**Cloud & Orchestration**  
+`Microsoft Azure` `azure Data Factory` `ADLS Gen2` `Azure Key Vault`
 
 **Data Platforms & Processing**  
-`Databricks` `Apache Spark` `PySpark` `Delta Lake`
+`Databricks` `Apache Spark` `PySpark` `Delta Lake` `Unity Catalog`
 
 **Databases**  
 `Microsoft SQL Server` `MySQL`
 
 **Languages**  
-`Python` `SQL`
+`Python` `SQL` `DAX`
 
 **Architecture & Modeling**  
 `Medallion Architecture` `Star Schema` `Data Lakehouse` `ETL / ELT Pipelines`
+
+**BI & Version Control**
+`Power BI` `Git` `GitHub`
 
 ---
 
