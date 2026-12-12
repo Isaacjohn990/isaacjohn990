@@ -50,10 +50,6 @@ My focus is building modern data warehouses, Lakehouse, and Pipelines, designing
 
 ---
 
-### 🚀 Featured Project
-
----
-
 ### 🚀 Featured Projects
 
 #### [🌦️ Azure: Metadata-Driven Weather Lakehouse](https://github.com)
