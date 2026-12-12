@@ -1,9 +1,9 @@
-<h1 align="center">Hi, Isaac John, here 👋</h1>
+<h1 align="center">Hi, I'm Isaac John👋</h1>
 <h3 align="center">I am a Data Engineer </h3>
 
 <p align="center">
-  I love turning messy, raw data into clean, reliable systems that businesses can actually trust and use <br>
-My focus is building modern data warehouses,Lakehouses, and Pipelines, designing solid Star Schemas, and working with cloud platforms to create scalable data infrastructure.
+  I love turning messy, raw data into clean, reliable systems that businesses can actually trust and use. <br>
+My focus is building modern data warehouses, Lakehouse, and Pipelines, designing solid Star Schemas, and working with cloud platforms to create scalable data infrastructure.
 </p>
 
 ---
